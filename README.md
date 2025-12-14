@@ -1,4 +1,9 @@
-## Hi there 👋
+ 👋Hello, I’m Nisha Nivruti Kamble
+
+💻 I am a Computer Science student passionate about Artificial Intelligence, UX/UI design and data analytics. I enjoy creating intelligent, user-focused digital solutions by combining clean design, data-driven insights, and efficient system architecture.
+
+🚀 I actively work on real-world projects that focus on scalability, security, and usability, and I am always eager to learn new technologies and improve my skills. I believe in building technology that is not only functional, but also meaningful and impactful.
+
 
 <!--
 **nishakamble178/nishakamble178** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
